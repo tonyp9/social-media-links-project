@@ -1,0 +1,86 @@
+:root {
+  --green: hsl(75, 94%, 57%);
+  --white: hsl(0, 0%, 100%);
+  --grey-700: hsl(0, 0%, 20%);
+  --grey-800: hsl(0, 0%, 12%);
+  --grey-900: hsl(0, 0%, 8%);
+}
+.green {
+  color: var(--green);
+}
+
+p,span {
+  font-size: 0.875rem;
+  font-weight: 400;
+}
+.green {
+  font-weight: 600;
+}
+
+body, main, .links {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+body, main {
+  align-items: center;
+}
+
+
+body {
+  background-color: var(--grey-900);
+  min-height: 100vh;
+  font-family: "Inter", sans-serif;
+}
+main {
+  max-width: 375px;
+  width: 75%;
+  background-color: var(--grey-800);
+  color: var(--white);
+  padding: 20px;
+}
+main, .links li {
+  border-radius: 12px;
+}
+main img {
+  max-width: 100%;
+  width: 125px;
+  border-radius: 50%;
+}
+.links {
+  padding: 0;
+  list-style-type: none;
+  display: flex;
+  gap: 1em;
+  width: 100%;
+}
+footer {
+  align-items: center;
+}
+.links li {
+  text-align: center;
+  padding: 10px 15px;
+  background-color: var(--grey-700);
+
+}
+
+li a {
+  color: var(--white);
+  font-family: inherit;
+  text-decoration: none;
+  font-weight: 700;
+  
+}
+.links li a {
+  color: inherit;
+}
+
+ul li:focus-visible, ul li:hover {
+  background-color: var(--green);
+  color: var(--grey-900);
+}
+footer {
+  margin-top: 1.50em;
+  color: var(--white);
+}
+
