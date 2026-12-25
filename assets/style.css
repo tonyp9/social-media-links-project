@@ -9,9 +9,12 @@
   color: var(--green);
 }
 
+p {
+  font-weight: 400;
+}
+
 p,span {
   font-size: 0.875rem;
-  font-weight: 400;
 }
 .green {
   font-weight: 600;
